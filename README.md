@@ -1,11 +1,14 @@
 # Article Recommender
 
-We built this Android app in 2020 to recommend Naver News articles based on
-what each reader opened. It received an Encouragement Prize at Soongsil
-University's Smart System Competition.
+We built the first Android prototype in 2020 to recommend Naver News articles
+based on each reader's history. It received an Encouragement Prize at
+Soongsil University's Smart System Competition.
 
-The original crawler used TextRank to extract keywords. A Django backend
+The original crawler used TextRank to extract keywords. The Django backend
 updates each reader's keyword profile and ranks articles by cosine similarity.
+
+In 2026, I used AI coding tools to help update the Android build and improve
+how the server handles file uploads and request signing.
 
 [Try the ranking example](docs/ranking-example.md) with three fictional articles.
 It runs locally without Android, a web server or a connection to Naver.
